@@ -1,0 +1,9 @@
+```php
+Nodes::Scan($node)
+Nodes::scanGlusterfs($node)
+Nodes::scanIscsi($node)
+Nodes::scanLvm($node)
+Nodes::scanLvmthin($node)
+Nodes::scanUsb($node)
+Nodes::scanZfs($node)
+```
